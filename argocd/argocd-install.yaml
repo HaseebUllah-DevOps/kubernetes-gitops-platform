@@ -1,0 +1,5 @@
+# Minimal ArgoCD installation (namespace+CRDs omitted for brevity)
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: argocd
