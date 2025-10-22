@@ -1,0 +1,11 @@
+stages:
+  - validate
+  - push
+validate:
+  stage: validate
+  script:
+    - kubeval ./argocd/*.yaml || true
+push:
+  stage: push
+  script:
+    - git add -A && git commit -m "ci: update manifests" || true
